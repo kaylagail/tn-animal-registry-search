@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-05T19:17:58.016Z",
+  "generatedAt": "2026-12-12T04:14:33.037Z",
   "sourceUrl": "https://www.tn.gov/tbi/tennessee-animal-abuse-registry.html",
   "lawUrl": "https://www.tn.gov/content/dam/tn/tbi/documents/PC0413_-_Tennessee_Animal_Abuser_Registration_Act.pdf",
   "sourceDisclaimer": "The information contained in the registry is provided to the Tennessee Bureau of Investigation by the appropriate clerk in each county. The TBI does not independently verify the convictions, and cannot guarantee their accuracy. Therefore, this information should be regarded as a resource suggesting the need for further inquiry.",
-  "recordCount": 37,
+  "recordCount": 38,
   "records": [
     {
       "id": "steven-kieth-anglemeyer|9-24-1966|sumner|2026-09-24|aggravated-cruelty-to-animals",
@@ -183,6 +183,21 @@
       "expirationDateDisplay": "11-23-2028",
       "imageUrl": "https://www.tn.gov/tbi/tennessee-animal-abuse-registry/_jcr_content/content/tn_textandimage_copy/image.img.png/1795543886659.png",
       "imageAlt": "Picture of LARRY D. HINDS",
+      "sourceUrl": "https://www.tn.gov/tbi/tennessee-animal-abuse-registry.html"
+    },
+    {
+      "id": "charisma-johnston|10-08-2002|sullivan|2026-10-23|aggravated-cruelty-to-animals-2-counts-",
+      "name": "CHARISMA JOHNSTON",
+      "dob": "10-08-2002",
+      "address": "104 DANIELS WAY, JOHNSON CITY, TN 37615",
+      "countyOfConviction": "SULLIVAN",
+      "offense": "AGGRAVATED CRUELTY TO ANIMALS (2 COUNTS)",
+      "convictionDate": "2026-10-23",
+      "convictionDateDisplay": "10-23-2026",
+      "expirationDate": "2028-10-23",
+      "expirationDateDisplay": "10-23-2028",
+      "imageUrl": "https://www.tn.gov/tbi/tennessee-animal-abuse-registry/_jcr_content/content/tn_textandimage_copy_108979927/image.img.png/1796928643333.png",
+      "imageAlt": "Picture of CHARISMA JOHNSTON",
       "sourceUrl": "https://www.tn.gov/tbi/tennessee-animal-abuse-registry.html"
     },
     {
